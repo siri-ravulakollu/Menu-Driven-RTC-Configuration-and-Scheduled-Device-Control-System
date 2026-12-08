@@ -98,4 +98,5 @@ Overall, this project provides a strong foundation for understanding real-time e
 
 Developed by 
 Ravulakollu Shirisha
+
 Project : Menu-Driven RTC Configuration and Scheduled Device Control System
